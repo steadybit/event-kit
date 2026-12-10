@@ -77,7 +77,7 @@ Defines the event names that you want to subscribe to. The special case `["*"]` 
 
 Each time a Steadybit event occurs that matches the `listenTo` configuration, Steadybit will send a request to the endpoint. The request will contain the event data.
 
-Please note that event data is not provided in real time. Agents are polling the platform for new events within the configured registration interval (default: 5 seconds). The amount of returned events per registration interval is limited to 50, following events will be submitted within the next intervals.
+Event data is not provided in real time. Agents are polling the platform for new events within the configured registration interval (default: 5 seconds). The amount of returned events per registration interval is limited to 50, following events will be submitted within the next intervals.
 
 #### Example
 
